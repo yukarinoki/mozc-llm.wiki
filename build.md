@@ -1,1 +1,1 @@
-Welcome to the mozc-llm wiki!
+https://github.com/yukarinoki/reseach/issues/61
